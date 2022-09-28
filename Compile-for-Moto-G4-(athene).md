@@ -40,9 +40,9 @@ git config --global user.name "Your Name"
 git config --global user.email "you@example.com"
 
 # Moto Specific files, some may take long time
-git clone --depth=1 https://github.com/Ghost-Reborn/athene_ten_device device/motorola/athene
-git clone --depth=1 https://github.com/Ghost-Reborn/athene_ten_kernel kernel/motorola/msm8952
-git clone --depth=1 https://github.com/Ghost-Reborn/athene_ten_vendor vendor/motorola/athene
+git clone https://github.com/Ghost-Reborn/athene_ten_device device/motorola/athene
+git clone https://github.com/Ghost-Reborn/athene_ten_kernel kernel/motorola/msm8952
+git clone https://github.com/Ghost-Reborn/athene_ten_vendor vendor/motorola/athene
 
 ```
 
